@@ -1,0 +1,21 @@
+homeassistant/components/switchbot/manifest.json
+  s_f604c511e99b7e::t_accd4c1f6ae92b 47
+requirements_all.txt
+  s_f604c511e99b7e::t_b3ee4b335f71b8 86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5e70e30b017a2e9459b5cc147d6d0c8e0857333c",
+  "prompts": {},
+  "sessions": {
+    "s_f604c511e99b7e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25a4a-b2c4-7951-a09c-983695ca9dfe",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Fan Kai <fankai@onero.com>"
+    }
+  }
+}
